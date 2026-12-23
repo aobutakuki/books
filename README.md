@@ -35,14 +35,9 @@ There are also some books that allow us to become a better version of ourselves 
 - **Operating Systems: Three Easy Pieces** by Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau
 - **Practical Malware Analysis** by Michael Sikorski and Andrew Honig
 
-**Import and Export**
-
-- **International Logistics: The Management of International Trade Operations** by Pierre A. David
-- **Comércio Exterior e Despacho Aduaneiro**
-- **Curso de Direito Aduaneiro**
 
 
-### Reviews :yay:
+### Reviews
 
 ## So Good They Can't Ignore You
 In *So Good They Can't Ignore You*, Cal Newport provides a compelling look at how careers are structured and why certain roles offer high pay and deep satisfaction while others do not.
