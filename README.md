@@ -14,6 +14,34 @@ There are also some books that allow us to become a better version of ourselves 
 **So Good They Can't Ignore You** by Cal Newport
 
 
+## ON-GOING BOOKS AND READ LIST
+
+### On-going
+
+- **Computer Systems: A Programmer's Perspective** by Randal E. Bryant and David R. O'Hallaron
+
+### Read list
+
+**Computer Science**
+
+- **Designing Data-Intensive Applications** by Martin Kleppmann
+- **Introduction to Algorithms (CLRS)** by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein
+- **Structure and Interpretation of Computer Programs (SICP)** by Harold Abelson and Gerald Jay Sussman
+- **Concepts, Techniques, and Models of Computer Programming** by Peter Van Roy and Seif Haridi
+- **Software Craftsmanship**
+
+**Low-Level and Reverse Engineering**
+
+- **Operating Systems: Three Easy Pieces** by Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau
+- **Practical Malware Analysis** by Michael Sikorski and Andrew Honig
+
+**Import and Export**
+
+- **International Logistics: The Management of International Trade Operations** by Pierre A. David
+- **Comércio Exterior e Despacho Aduaneiro**
+- **Curso de Direito Aduaneiro**
+
+
 ### Reviews :yay:
 
 ## So Good They Can't Ignore You
